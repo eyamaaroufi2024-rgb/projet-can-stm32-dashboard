@@ -22,11 +22,13 @@ Le dashboard PyQt5 tourne sur le PC, connecté à la carte passerelle en UART, e
 
 ## Démo
 
-### Vidéos du projet
+![Aperçu animé du dashboard](result_capture/dashboard_apercu.gif)
 
-- [▶️ Démo 1](result_capture/20443.mp4)
-- [▶️ Vidéo du 30 juin](result_capture/Video%202026-06-30%20at%2014.01.22.mp4)
-- [▶️ Démo fonctionnelle](result_capture/capture%20vedio%20fonctionnelle%20finalle%20.mp4)
+### Vidéos du projet (téléchargement)
+
+- [▶️ Démo 1](https://raw.githubusercontent.com/eyamaaroufi2024-rgb/projet-can-stm32-dashboard/main/result_capture/20443.mp4)
+- [▶️ Vidéo du 30 juin](https://raw.githubusercontent.com/eyamaaroufi2024-rgb/projet-can-stm32-dashboard/main/result_capture/Video%202026-06-30%20at%2014.01.22.mp4)
+- [▶️ Démo fonctionnelle](https://raw.githubusercontent.com/eyamaaroufi2024-rgb/projet-can-stm32-dashboard/main/result_capture/capture%20vedio%20fonctionnelle%20finalle%20.mp4)
 
 ### Montage du réseau
 
@@ -35,7 +37,6 @@ Le dashboard PyQt5 tourne sur le PC, connecté à la carte passerelle en UART, e
 ---
 ## Validation — capture PCAN-View
 
-![Capture PCAN-View](docs/assets/screenshots/pcan_view_capture.jpg)
 
 Cette capture d'écran de **PCAN-View** confirme que le bus CAN fonctionne réellement à 250 kbit/s et que toutes les trames attendues circulent bien, indépendamment du firmware/dashboard :
 
@@ -67,7 +68,6 @@ La mesure de fréquence affichée (**41.667 kHz**, duty cycle 16.67 %) sur un fr
 
 ## Schéma du réseau
 
-![Schéma réseau](docs/assets/network_diagram.jpg)
 
 Ce schéma illustre le principe général du réseau CAN multi-nœuds (un membre = une carte = une grandeur envoyée sur le bus, le tout centralisé dans le dashboard). Les ID CAN affichés dans mon README restent ceux du tableau [Répartition des nœuds](#-répartition-des-nœuds) ci-dessus (`0x55C`, `0x406`, `0x456`, `0x390`, `0x790`, `0x500`, `0x501`) — le schéma sert ici à visualiser l'architecture, pas à remplacer la table de référence.
 
