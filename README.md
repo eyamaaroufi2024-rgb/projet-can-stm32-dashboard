@@ -22,17 +22,16 @@ Le dashboard PyQt5 tourne sur le PC, connecté à la carte passerelle en UART, e
 
 ## Démo
 
-![Démo dashboard](docs/assets/screenshots/dashboard_demo.gif)
+### Vidéos du projet
 
-*Vidéo complète : [dashboard_demo.mp4](docs/assets/demo/dashboard_demo.mp4)*
-*Vidéo courte (WhatsApp) : [dashboard_demo_short.mp4](docs/assets/demo/dashboard_demo_short.mp4)*
+- [▶️ Démo 1](result_capture/20443.mp4)
+- [▶️ Démo fonctionnelle](result_capture/capture%20vedio%20fonctionnelle%20finalle%20.mp4)
 
-Le GIF ci-dessus montre le dashboard PyQt5 en fonctionnement réel : jauges qui bougent en direct au fil des trames CAN reçues, indicateurs qui s'allument, contrôle de la Porte Droite.
+### Montage du réseau
 
-> Voir la section [Ajouter la vidéo de démo](#ajouter-la-vidéo-de-démo) plus bas pour la méthode recommandée sur GitHub.
+![Montage des cartes STM32](result_capture/WhatsApp%20Image%202026-07-01%20at%2011.44.03.jpeg)
 
 ---
-
 ## Validation — capture PCAN-View
 
 ![Capture PCAN-View](docs/assets/screenshots/pcan_view_capture.jpg)
@@ -52,7 +51,7 @@ Cette table permet de prouver, indépendamment du code, que l'arbitrage du bus e
 
 ### Décodage bit à bit — Saleae Logic Pro 8
 
-![Décodage trame CAN Saleae](docs/assets/screenshots/saleae_frame_decode.jpg)
+![Décodage trame CAN Saleae](result_capture/20446.jpg)
 
 Cette capture (Logic 2 + Saleae Logic Pro 8) montre le décodage complet d'une trame CAN standard sur l'ID `0x55C` (Pression), champ par champ :
 
@@ -207,16 +206,6 @@ Choisir le port série de la carte passerelle puis cliquer sur **Connecter** :
 - **macOS :** généralement `/dev/tty.usbmodemXXXX`
 
 ---
-
-## Ajouter la vidéo de démo
-
-GitHub ne joue pas bien les fichiers vidéo simplement committés dans le repo (ils s'affichent en lien "Download", pas en lecteur intégré). Deux méthodes fonctionnent :
-
-1. **Recommandé — upload via l'interface web GitHub :**
-   Ouvre ton fichier `README.md` sur GitHub en mode édition (icône crayon), puis **glisse-dépose ta vidéo directement dans la zone de texte**. GitHub l'héberge automatiquement et insère un lien du type `https://github.com/<user>/<repo>/assets/.../video.mp4` qui, lui, se lit en ligne dans le README. Colle ce lien à la place de `docs/assets/demo/dashboard_demo.mp4`.
-
-2. **Alternative — GIF animé :**
-   Convertis un extrait de ta vidéo en GIF (par ex. avec `ffmpeg` ou un outil en ligne), place-le dans `docs/assets/screenshots/dashboard_demo.gif`, et garde le lien vers la vidéo complète en `.mp4` pour ceux qui veulent la voir en entier (comme dans la section *Démo* ci-dessus). Le GIF s'affiche directement, le `.mp4` reste en téléchargement.
 
 ## Équipe
 
