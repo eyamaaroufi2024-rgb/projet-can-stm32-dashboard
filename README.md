@@ -25,6 +25,7 @@ Le dashboard PyQt5 tourne sur le PC, connecté à la carte passerelle en UART, e
 ### Vidéos du projet
 
 - [▶️ Démo 1](result_capture/20443.mp4)
+- [▶️ Vidéo du 30 juin](result_capture/Video%202026-06-30%20at%2014.01.22.mp4)
 - [▶️ Démo fonctionnelle](result_capture/capture%20vedio%20fonctionnelle%20finalle%20.mp4)
 
 ### Montage du réseau
